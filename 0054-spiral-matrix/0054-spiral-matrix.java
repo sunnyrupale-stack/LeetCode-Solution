@@ -2,7 +2,6 @@ class Solution {
     public List<Integer> spiralOrder(int[][] matrix) {
 
         List<Integer> list = new ArrayList<>();
-        int r = matrix.length, c = matrix[0].length;
 
         int bottom = 0, top = matrix.length - 1;
         int left = 0, right = matrix[0].length - 1;
