@@ -4,14 +4,14 @@ class Solution {
 
         for(int r = 0; r < numRows; r++){
             List<Integer> row = new ArrayList<>();
-
             long val = 1;
-
+            
             for(int c = 0; c <= r; c++){
                 row.add((int)val);
 
-                val = val * (r-c)/(c+1);
+                val = val * (r - c) / (c+1);
             }
+
             ans.add(row);
         }
         return ans;
