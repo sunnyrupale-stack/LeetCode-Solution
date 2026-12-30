@@ -25,17 +25,4 @@ class Solution {
         }
         return nums;
     }
-    private void swap(int[] nums,int f,int s){
-        int t = nums[f];
-        nums[f] = nums[s];
-        nums[s] = t;
-    }
-
-    private void reverse(int[] nums,int f,int l){
-        while(f < l){
-            swap(nums,f,l);
-            f++;
-            l--;
-        }
-    }
 }
